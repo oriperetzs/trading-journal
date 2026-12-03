@@ -85,7 +85,9 @@ nav .plus{box-shadow:0 0 0 5px var(--bg)}
 .sh>.sec:first-child{position:sticky;top:0;z-index:3;background:var(--bg);margin:0 -16px 10px!important;padding:22px 16px 12px;border-bottom:1px solid var(--line)}
 .sh>.sec:first-child::before{content:"";position:absolute;top:8px;left:50%;width:38px;height:4px;margin-left:-19px;border-radius:9px;background:color-mix(in srgb,var(--tx) 18%,transparent)}
 .sh>.sec:first-child a{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--r) 14%,transparent);border:1px solid color-mix(in srgb,var(--r) 35%,transparent);font-size:0;color:transparent;cursor:pointer}
-.sh>.sec:first-child a::after{content:"✕";font-size:16px;font-weight:700;color:var(--r)}
+.sh>.sec:first-child a{position:relative}
+.sh>.sec:first-child a::before,.sh>.sec:first-child a::after{content:"";position:absolute;top:50%;left:50%;width:14px;height:2px;margin:-1px 0 0 -7px;border-radius:2px;background:var(--r);transform:rotate(45deg)}
+.sh>.sec:first-child a::before{transform:rotate(-45deg)}
 .sh>.sec:first-child a:active{transform:scale(.92)}
 @keyframes fd{from{opacity:0}}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
